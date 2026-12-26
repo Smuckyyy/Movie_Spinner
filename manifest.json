@@ -1,0 +1,21 @@
+{
+    "name": "Movie Spinner",
+    "short_name": "Movie Spinner",
+    "description": "A shared movie night roulette wheel",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#101014",
+    "theme_color": "#101014",
+    "icons": [
+        {
+            "src": "Spinner.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "Spinner.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

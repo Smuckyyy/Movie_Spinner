@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Spinner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#101014">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1> The Movie Spinner </h1>
+        <p>Screw giving one person the decision to pick the movie, this solves both of the indecisiveness. Your welcome. ;) </p>
+    </header>
+
+    <main class="app-container">
+
+        <!-- MOVIE DATABASE -->
+         <section class="movie-library">
+            <h2>Our Movies</h2>
+
+            <div class="add-movie">
+                <input
+                    type="text"
+                    id="movieInput"
+                    placeholder="Enter a movie..."
+                >
+                <button id="addMovieBtn">+</button>
+            </div>
+
+            <div id="movieList" class="movie-list">
+            <!-- Movies will appear here -->
+            </div>
+         </section>
+
+        <!-- SPINNER -->
+        <section class="spinner-section">
+            <h2>What are we watching?</h2>
+
+            <div class="spinner-container">
+                <div class="spinner-pointer"></div>
+
+                <div class="spinner-wheel" id="spinnerWheel">
+                    <div id="wheelSlices" class="wheel-slices"></div>
+                </div>
+            </div>
+
+            <button id="spinBtn" class="spin-button"> Spin the Wheel </button>
+
+            <div id="winner" class="winner">
+                TURN THAT SHIT ON!
+            </div>
+        </section>
+    </main>
+    
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
