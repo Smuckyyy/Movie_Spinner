@@ -151,7 +151,7 @@ function spinWheel() {
 
     spinBtn.disabled = true;
 
-    winnerDisplay.textContent = "The suspense is killing us...";
+    winnerDisplay.textContent = "What's it gonna be bruh...";
 
     // Select the winning movie
     const randomIndex = Math.floor(Math.random() * movies.length);
